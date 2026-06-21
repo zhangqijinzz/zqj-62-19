@@ -49,6 +49,24 @@ export interface MovingRecord {
   moveDate: string
   description: string
   items: PackedItem[]
+  city?: string
+}
+
+export interface HistoricalEvent {
+  id: string
+  year: number
+  month?: number
+  day?: number
+  title: string
+  description: string
+  category: '经济' | '社会' | '科技' | '文化' | '政策'
+  emoji: string
+}
+
+export interface CityAggregation {
+  city: string
+  count: number
+  recordIds: string[]
 }
 
 export interface CityFragment {
